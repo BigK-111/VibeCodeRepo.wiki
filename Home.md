@@ -1,19 +1,23 @@
-1. I want a game about a ball bouncing tower defense game and factory type game where there are rounds and you can change the terrain for your advantage for either defending and/ or making money and the two objectives are defending a core and making money every round/ quota, you make money by getting balls in to enemies spawn point, i want the round will start immediately and you cannot control the time, because i want the game to be very pressuring. i want the balls to bounce realistically.
+Main Topic: Something about a ball bouncing.
 
-2. I want there to be upgrades where you can increase dmg, amount of balls, speed, etc. dmg should also be equal to money made every time a ball makes it to the enemy spawn point.
+1. The game is going to be about like a factory type game where you sell balls to meet a certain quota every round and every round has a time limit, however using the balls bouncing as a mode of transport.
 
-3. I want there to be a shop for buying different types of attributes for your balls like they can explode, duplicate, become bigger, faster, healing the core, etc.
+2. Instead of conveyer belts and refineries the way you transport and upgrade your products will be through walls which the balls bounce off of which is how you transport the balls, the balls are modified whenever they bounce off of the walls. There will be different walls like a fire, lava, gold, slime, toxic, nuclear, electric, ice, glacier, earth, water, dimond, ruby, emerald, plastic, metal, wood, nature, giant, small, glass,  etc, that give modifiers to the ball which helps them sell for more. The walls will be made using two clicks. Make sure that there is a sell feature for walls.
 
-4. I want there to be different types of structures you can add like walls that block the ball, cannons that allows the ball to be shot toward the enemy at a quick speed, etc. the walls should have no spaces in between them so that the balls cant go past them and the balls should bounce immediately so that the balls don't glide past them.
+3. The balls are able to be upgraded which will make them bigger depending on the upgrade, the upgrade ranking will be in the following order electron, proton, atom, rock, ping pong ball, tennis ball, baseball, volleyball, soccerball, basketball, beachball, moon, planet, star, blackhole, universe ball, however do not make them extremely small are large but just slightly bigger than the last.
 
-5. I want there to be a stat system where you can see all stats such as dmg and attributes.
+4. Create a modifier system where each modifier can boost give more boosts or reduction to the balls value, depending on the balls current modifiers, for example if the ball already had a fire and got a lava modifier the balls value would increase with the lava and fire modifier, however it will also get an additional boost to its value because of the synergy with fire and lava, another example would be if the ball already had ice modifier and got a fire modifier it would get both of the modifiers boost, but also gets a reduction to it's value because of the poor synergy.
 
-6. i want there to be a difficulty system and a menu where you can adjust settings and a restart button.
+5. Create upgrades for the ball dispenser, like faster production, mutation chance like spawning with a random modifier, etc. 
 
-7.i want the enemies should progressively get stronger and the quota should get larger per round and should be in tune with the difficulty.
+6. Make the quota will increase every round.
 
- 8. i want a way so that you can skip rounds.
+7. Create a twist system where every round you get an option to get a twist which give you a positive effect, however also has a negative affect, for example a twist could have you make more money but your ball dispenser is slower.
 
-9. i want there to be a map system where there are places that make more money for you if you manage to get your balls there and each map should have a different theme like kingdoms, space etc.
+8. Create an index with all discovered modifiers and what other modifiers go good together with them.
 
-10.
+9. Create a zooming out and in feature.
+
+10. Create a selling place and make it moveable.
+
+11. Create a time controlling system that includes, pausing, fast time, slow time, etc.
